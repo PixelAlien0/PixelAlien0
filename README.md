@@ -1,6 +1,6 @@
 # Keith Lawrenz M. Andoy
 
-I’m Keith, a second-year Bachelor of Science in Information Technology student at the University of Mindanao Tagum Campus who builds practical tools, interactive web apps, and game mods. I like working on clean, modular interfaces where a small workflow tweak saves a lot of repeated effort—whether that’s trimming short-form videos, ringing up a sale, studying for a database exam, or simulating neural networks in the browser.
+I’m Keith, a second-year Bachelor of Science in Information Technology student at the University of Mindanao Tagum Campus who builds practical tools, interactive web apps, and game mods. I like working on clean, modular interfaces where a small workflow tweak saves a lot of repeated effort whether that’s trimming short-form videos, ringing up a sale, studying for a database exam, or simulating neural networks in the browser.
 
 I pair my IT foundation in databases, web development, and design with modern AI-assisted workflows to take projects from concept to working software quickly.
 
@@ -9,7 +9,7 @@ I pair my IT foundation in databases, web development, and design with modern AI
 ## Currently Building
 
 ### [AccountWarm](https://github.com/PixelAlien0/AccountWarmer)
-A local workspace for short-form video production that grew out of an account manager. Import footage, search local transcripts by phrase, trim cuts, and export MP4s with or without burned-in captions—while tracking which clips are queued or already posted.
+A local workspace for short-form video production that grew out of an account manager. Import footage, search local transcripts by phrase, trim cuts, and export MP4s with or without burned-in captions while tracking which clips are queued or already posted.
 
 **Stack:** `JavaScript` · `Node.js` · `FFmpeg` · `faster-whisper` · `Playwright`
 
