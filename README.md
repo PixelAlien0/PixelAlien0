@@ -18,6 +18,5 @@ The web interface uses JavaScript and Node.js. FFmpeg handles video processing, 
 | --- | --- |
 | [METRO Point of Sale](https://github.com/PixelAlien0/TERMINAL) | Tracks inventory, scans barcodes, calculates VAT and prints receipts through a Python server and a browser interface. |
 | [StudyGG](https://github.com/PixelAlien0/StudyGG) | An interactive review guide for database systems and SQL exams. |
-| [PulseChat](https://github.com/PixelAlien0/ProjectChat) | A TypeScript team chat app that keeps conversations in sync across windows. |
 | [BAR EditP](https://github.com/PixelAlien0/EditP) | A local editor for Beyond All Reason game data with validation and lobby package exports. |
 | [ScavX](https://github.com/PixelAlien0/ScavX) | A collection of Beyond All Reason tweaks, unit references and lobby commands. |
